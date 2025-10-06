@@ -1,6 +1,7 @@
 import { test, expect } from "@fixtures/pages.fixtures";
 import { LoginPage } from "@pages/login/login.page";
 import { registerUser } from "@datafactory/register";
+import { test, expect } from "@fixtures/pages.fixtures";
 
 test("login without page object", async ({ page }) => {
   await page.goto("https://practicesoftwaretesting.com/");

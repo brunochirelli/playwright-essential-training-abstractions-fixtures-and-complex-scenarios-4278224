@@ -1,4 +1,4 @@
-import { test, expect } from "@playwright/test";
+import { test, expect } from "@fixtures/pages.fixtures";
 
 test.describe("Home page with no auth", () => {
   test.beforeEach(async ({ page }) => {

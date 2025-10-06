@@ -3,7 +3,7 @@ import { registerUser } from "@datafactory/register";
 import { MessagesPage } from "@pages/account/messages.page";
 import { ContactPage } from "@pages/contact/contact.page";
 import { LoginPage } from "@pages/login/login.page";
-import { test, expect } from "@playwright/test";
+import { test, expect } from "@fixtures/pages.fixtures";
 
 test("customer reply to a message", async ({ context, page }) => {
   const timestamp = Date.now(); // Gets current epoch time in milliseconds

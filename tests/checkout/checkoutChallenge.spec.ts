@@ -1,4 +1,4 @@
-import { test, expect } from "@playwright/test";
+import { test, expect } from "@fixtures/pages.fixtures";
 import { randomState } from "@helpers/states";
 
 test.describe("Checkout challenge", async () => {
